@@ -10,11 +10,13 @@
 <hr>
 
 ### Currently...
-- A software engineering intern @ ScalePad 🌱
-- A software dev @ UBC Launch Pad  
-- Learning Mandarin and how to cook 😔
+- Software Lead @ UBC Launch Pad
+- Learning Mandarin and how to cook 
 
-
+### Previously ...
+- Software Engineering Intern @ ScalePad
+- Software Engineering Intern @ Borrow'd
+  
 ### Find Me Here...
 - LinkedIn: [in/ansonnchan](https://www.linkedin.com/in/ansonnchan/)
 - Email: ansonnchan95@gmail.com
