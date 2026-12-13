@@ -6,17 +6,19 @@
 <br>
 🇭🇰 I was born in Hong Kong, but was raised in Australia for 15 years 
 <br>
-🎾 I love playing racket sports such as badminton, tennis, table tennis, and even pickleball 
+🎾 I love playing racket sports such as badminton, tennis, and table tennis
 <hr>
 
 ### Currently...
 - Software Lead @ UBC Launch Pad
-- Learning Mandarin and how to cook 
+- Learning Mandarin and how to cook
+- Playing lots of pickleball 
 
 ### Previously ...
-- Software Engineering Intern @ ScalePad
-- Software Engineering Intern @ Borrow'd
-  
+- Shipped production tooling and backend infrastructure @ ScalePad
+- Built backend features and notification systems @ Borrow'd
+
+
 ### Find Me Here...
 - LinkedIn: [in/ansonnchan](https://www.linkedin.com/in/ansonnchan/)
 - Email: ansonnchan95@gmail.com
