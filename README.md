@@ -15,8 +15,8 @@
 - Playing lots of pickleball 
 
 ### Previously ...
-- Shipped production tooling and backend infrastructure @ ScalePad
-- Built backend features and notification systems @ Borrow'd
+- Software engineer intern @ ScalePad
+- Software engineer intern @ Borrow'd
 
 
 ### Find Me Here...
